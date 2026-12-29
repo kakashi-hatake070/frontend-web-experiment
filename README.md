@@ -15,7 +15,7 @@ This repository contains code and resources for **Project**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kakashi-hatake070/Project.git
+   git clone https://github.com/kakashi-hatake070/frontend-web-experiment.git
    ```
 2. Open the folder and follow project-specific files/instructions.
 
